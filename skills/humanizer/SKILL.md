@@ -7,7 +7,7 @@ description: |
   language, stock AI words, bold labels, or filler.
 license: MIT
 metadata:
-  version: "5.1.0"
+  version: "5.1.1"
 ---
 
 # Humanizer
