@@ -1,9 +1,21 @@
 # Changelog
 
+## 5.1.1
+
+- Synced upstream Humanizer 5.0.1 and 5.0.2 (documentation and example updates: tightened README/SKILL prose, grounded Before/After examples, new Undo Send hero example). Bangla support (§27–§31) unchanged.
+
 ## 5.1.0
 
 - Added Bangla prose support: five new patterns (§27–§31) covering translated-from-English syntax, stock Bangla AI phrases, register slips (সাধু/চলিত, আপনি/তুমি/তুই), Bangla chatbot residue, and over-formal word choice, each with before/after examples.
 - Skill description and README updated for English + Bangla.
+
+## 5.0.2
+
+- Replaced the Undo Send hero example and its animated SVG with the plainer version: the prompt now reads “Humanize this:” followed by the draft, and the rewrite leads with the missing attachment.
+
+## 5.0.1
+
+- Tightened the README and SKILL prose and grounded the Before/After examples so each rewrite keeps the facts in its draft.
 
 ## 5.0.0
 
