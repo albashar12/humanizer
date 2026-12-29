@@ -21,8 +21,7 @@ npx skills add blader/humanizer
 Give your agent a draft and a little context about who’s writing. Here’s the prompt that produced the example above with Claude Sonnet 5.5.
 
 ```text
-Humanize this as a casual note from me, the developer. I kept sending
-emails that said “see attached” with no attachment. Lead with that.
+Humanize this:
 
 🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net.
 It’s a game-changer that empowers you to send with confidence.
